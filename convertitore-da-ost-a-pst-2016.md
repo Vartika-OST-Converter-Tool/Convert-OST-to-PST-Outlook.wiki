@@ -1,0 +1,3 @@
+Lo strumento Vartika OST to PST Converter ti consente di convertire OST in formato PST Outlook e ripristinare i dati OST in formati PST, EML, MSG, HTML, zimbra, OLM, Windows, vCard, vCal, MBOX, EMLX e così via. Strumento di migrazione file OST per dividere file PST di grandi dimensioni in file PST piccoli in base alle proprie esigenze. Prima della conversione effettiva mostra l'anteprima della casella di posta recuperata insieme a e-mail, note, allegati e molti altri ecc.
+
+**[convertitore da ost a pst](https://www.vartikasoftware.com/blog/restore-exchange-ost-to-pst.html)**
