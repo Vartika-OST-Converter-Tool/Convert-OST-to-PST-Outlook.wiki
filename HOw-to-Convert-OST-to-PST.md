@@ -1,0 +1,3 @@
+Use the new Vartika OST to PST converter tool and convert all the OST files to Outlook PST format. The tool is 100% secure, converts bulk OST files to PST, and does not alter the user's data. A user can convert the OST files to other file formats including PST, EML, MSG, HTML , zimbra, OLM, windows, vCard, vCal, MBOX, EMLX, and etc.
+
+**[HOw to Convert OST to PST](https://www.vartikasoftware.com/blog/restore-exchange-ost-to-pst.html)**
